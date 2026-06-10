@@ -1,0 +1,36 @@
+# Dependencias y build
+node_modules/
+dist/
+
+# Credenciales (keys de Supabase y Roboflow) — NUNCA subir
+.env
+.env.local
+.env.*.local
+python/.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+
+# Artefactos generados por el pipeline (frames, debug, thumbnails)
+python/frames_calibracion/
+python/debug_rallies/
+public/thumbs/
+
+# Videos descargados (temporales de yt-dlp o copias locales)
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+
+# Pesos de modelos (se descargan solos con ultralytics)
+*.pt
+
+# Claude Code (settings locales de la máquina)
+.claude/settings.local.json
+
+# Sistema / logs
+.DS_Store
+*.log

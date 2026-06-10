@@ -1,0 +1,22 @@
+{
+  "_comentario": "Calibración para video FRONTAL (sesión a929dc33). 4 esquinas externas de la CANCHA COMPLETA 16x8 m, en orden: sup-izq, sup-der, inf-der, inf-izq. Imagen 640x360 px. Si subís un video con otra cámara, hay que recalibrar.",
+  "puntos_imagen": [
+    [232, 233],
+    [430, 229],
+    [638, 313],
+    [1,   326]
+  ],
+  "puntos_cancha_m": [
+    [0,  0],
+    [16, 0],
+    [16, 8],
+    [0,  8]
+  ],
+  "_comentario_area": "area_cancha_imagen: mismo polígono — la cancha completa ya está cubierta por las 4 esquinas.",
+  "area_cancha_imagen": [
+    [232, 233],
+    [430, 229],
+    [638, 313],
+    [1,   326]
+  ]
+}

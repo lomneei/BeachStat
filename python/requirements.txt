@@ -1,0 +1,11 @@
+# Python 3.14 friendly. `supabase` y `storage3` se evitan: storage3 arrastra
+# pyiceberg que requiere C++ build tools en 3.14. Usamos `postgrest` directo
+# (la DB es lo único que necesitamos) y `requests` para llamar a Roboflow.
+yt-dlp>=2024.1.0
+ultralytics>=8.1.0
+lap>=0.5.12
+opencv-python>=4.9.0
+numpy>=1.26.0
+postgrest>=0.16.0
+requests>=2.31.0
+python-dotenv>=1.0.0

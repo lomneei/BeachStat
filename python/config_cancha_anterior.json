@@ -1,0 +1,22 @@
+{
+  "_comentario": "puntos_imagen / puntos_cancha_m: 4 esquinas MEDIDAS en Paint de la media cancha cercana (cuadrado 8x8m). Se usa para HOMOGRAFÍA (coords exactas).",
+  "puntos_imagen": [
+    [1,   303],
+    [639, 290],
+    [540, 260],
+    [180, 260]
+  ],
+  "puntos_cancha_m": [
+    [0, 0],
+    [8, 0],
+    [8, 8],
+    [0, 8]
+  ],
+  "_comentario_area": "area_cancha_imagen: polígono ESTIMADO de la cancha completa (las esquinas lejanas se infieren extrapolando las líneas laterales). Se usa solo como máscara/filtro para S2/S3 — no afecta homografía. Orden: cerca-izq, cerca-der, lejos-der, lejos-izq.",
+  "area_cancha_imagen": [
+    [1,   303],
+    [639, 290],
+    [480, 242],
+    [255, 242]
+  ]
+}
